@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envcheck-cli"
+version = "0.1.0"
+description = "Lightweight, zero-dependency .env file validator and linter"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "habhabfor4"}]
+keywords = ["dotenv", "env", "linter", "validator", "cli"]
+
+[project.scripts]
+envcheck = "envcheck:main"
